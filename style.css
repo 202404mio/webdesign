@@ -11,9 +11,13 @@
             margin:0;
             padding:0;
         }
+#wrap{
+  width:980px;
+  margin:0 auto;
+}
 
       header{
-          width:980px;
+          
         color:brown;
           background-color:bisque;
         overflow:hidden;
@@ -24,68 +28,139 @@
      margin-bottom:10px
        float:left;
    }
-
-
-
-
-
-
-
-          h1{
-            margin-left:20px;
-            font-size:32px;
+#head_meg{
+  margin-top:20px;
+  margin-left:70px;
+  float:left;
+}
+ h1{
+            font-size:28px;
             color:crimson;
           }
-        header p{margin-left:20px;}
-      
-          nav{padding-left:10px;{
-              padding-top:5px;
-              padding-bottom:5px;
-                     padding-left:10px;
-              overflow:hidden;
-              background-color:burlywood;
+         nav{
+           padding-left:10px;
+              padding-right:10px;
+              
           }
         nav ul{list-style-type:none;}
         nav li{
-                     width:188px;
-            height:38px;
-            
-                     margin-right:10px;
-            padding:5px;
-            line-height:38px;
-            float:left;
-            border:solid 1px brown;
-            background-color:bisque;
-        }
+                     width:160px;
+            height:60px;
+          float:left;
+         }
+nav a{
+  display:block;
+  line-height:60px;
+  text-align:center;
+  color:darkred;
+  text-decoration:none;
+  background-image:url(../images/gold.png);
+}
+nav a:hover{
+  color:crimson;
+  font-weight:bold;
+  background-image:url(../images/silvar.png);
+}
 
  main{
-     clear:both;
-                 width:630px;
-     padding-top:10px;
-     padding-bottom:10px;
-                 padding-left:10px;
-     background-color:antiquewhite;
+     
+     padding-top:20px;
+   padding-left:20px;
+     padding-bottom:20px;
+    background-color:antiquewhite;
      overflow:hidden;
  }
     h2{
       font-size:24px;
+      width:400px;
+      height:60px;
+      margin-bottom:20px;
+      line-height:60px;
+      text-align:center;
       color:darkred;
+      background-image:url(../images/silver-h2.png);
     }
-    .sweets{
-                   width:200px;
-        
-        margin-top:20px;
-                    margin-right:10px;
-        float:left;
-        background-color:burlywood;
-    }
-      .sweets img{display:block;}
-        h3{font-size:20px;color:brown;}
-         footer{
-          clear:both;
-          width:600px;
-          padding:20px;
-          text-align:right;
-          background-color:peru;
-      }
-    
+  
+        h3{
+          width:220px;
+          height:70px;
+          margin-top:20px;
+      margin-bottom:20px;
+          font-size:20px;
+      line-height:70px;
+      text-align:center;
+      color:darkred;
+      background-image:url(../images/frame.png);
+          float:left;
+        }
+.margin_p{
+  margin-top:45px;
+  margin-left:20px;
+  color:brown;
+  flort:left;
+}
+#picup_img{
+  clear:both;
+  margin-right:20px;
+  float:left;
+}
+#picup_p{
+  width:440px;
+  height:280px;
+     padding:10px;
+  margin-right:20px;
+  border-radius:10px;
+    background-color:burlywood;
+     float:left;
+  
+}
+h4{
+  width:200px;
+          height:60px;
+          margin-bottom:10px;
+          font-size:20px;
+      line-height:60px;
+      text-align:center;
+      color:darkred;
+  borger-radius:10px;
+      background-image:url(../images/goldpanel.png);
+}
+#classic{clear:both;}
+.sweets{
+  width:280px;
+  padding:10px;
+  margin-right:20px;
+  border-radius:10px;
+    background-color:burlywood;
+     float:left;
+}
+footer{
+  clear:both;
+  
+  padding:20px;
+  text-align:right;
+  background-color:bisque;
+}
+  
+  
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  
+          
+          
