@@ -17,8 +17,7 @@
 }
 
       header{
-          
-        color:brown;
+           color:brown;
           background-color:bisque;
         overflow:hidden;
       }
@@ -63,7 +62,6 @@ nav a:hover{
 }
 
  main{
-     
      padding-top:20px;
    padding-left:20px;
      padding-bottom:20px;
@@ -112,8 +110,7 @@ nav a:hover{
   border-radius:10px;
     background-color:burlywood;
      float:left;
-  
-}
+  }
 h4{
   width:200px;
           height:60px;
@@ -136,8 +133,7 @@ color:darkred;
 }
 footer{
   clear:both;
-  
-  padding:20px;
+   padding:20px;
   text-align:right;
   background-color:bisque;
 }
